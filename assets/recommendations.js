@@ -1,11 +1,11 @@
 // Generated from public channel tabs: newest five + most-viewed five.
 window.UIKO_RECOMMENDATIONS = {
   "shorts": [
+    "https://www.youtube.com/shorts/HENdJztrzcI",
     "https://www.youtube.com/shorts/HA-AUYhCVK4",
     "https://www.youtube.com/shorts/piCzRzPhc0g",
     "https://www.youtube.com/shorts/wlkEEkpbos8",
     "https://www.youtube.com/shorts/nwQEr7bKHEg",
-    "https://www.youtube.com/shorts/QZMncAtREvI",
     "https://www.youtube.com/shorts/mOwL_T2QoXo",
     "https://www.youtube.com/shorts/Kww0cNJpPSQ",
     "https://www.youtube.com/shorts/ZDoygw6swVg",
@@ -22,15 +22,15 @@ window.UIKO_RECOMMENDATIONS = {
     "https://youtu.be/PCbTd9r-P1I",
     "https://youtu.be/BxQpu_MGM0s"
   ],
-  "updatedAt": "2026-11-28T20:11:46.066785+00:00",
+  "updatedAt": "2026-11-29T07:34:53.340124+00:00",
   "selection": {
     "shorts": {
       "latest": [
+        "HENdJztrzcI",
         "HA-AUYhCVK4",
         "piCzRzPhc0g",
         "wlkEEkpbos8",
-        "nwQEr7bKHEg",
-        "QZMncAtREvI"
+        "nwQEr7bKHEg"
       ],
       "popular": [
         "mOwL_T2QoXo",
@@ -39,8 +39,8 @@ window.UIKO_RECOMMENDATIONS = {
         "69mOekj3ZUw",
         "G8X-KrrkaJo"
       ],
-      "publicCount": 102,
-      "unavailableViewCounts": 0
+      "publicCount": 103,
+      "unavailableViewCounts": 1
     },
     "videos": {
       "latest": [
