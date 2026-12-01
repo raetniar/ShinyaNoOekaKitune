@@ -22,7 +22,7 @@ window.UIKO_RECOMMENDATIONS = {
     "https://youtu.be/PCbTd9r-P1I",
     "https://youtu.be/BxQpu_MGM0s"
   ],
-  "updatedAt": "2026-11-30T08:32:35.897659+00:00",
+  "updatedAt": "2026-12-01T02:19:16.706862+00:00",
   "selection": {
     "shorts": {
       "latest": [
