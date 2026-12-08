@@ -22,7 +22,7 @@ window.UIKO_RECOMMENDATIONS = {
     "https://youtu.be/PCbTd9r-P1I",
     "https://youtu.be/BxQpu_MGM0s"
   ],
-  "updatedAt": "2026-12-07T08:23:08.049793+00:00",
+  "updatedAt": "2026-12-08T02:09:26.772089+00:00",
   "selection": {
     "shorts": {
       "latest": [
@@ -39,7 +39,7 @@ window.UIKO_RECOMMENDATIONS = {
         "69mOekj3ZUw",
         "G8X-KrrkaJo"
       ],
-      "publicCount": 108,
+      "publicCount": 107,
       "unavailableViewCounts": 0
     },
     "videos": {
